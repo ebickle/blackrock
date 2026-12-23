@@ -1,6 +1,6 @@
 meta:
   id: monsters
-  title: Ultima VII MONSTERS.DAT
+  title: Ultima VII Monsters (MONSTERS.DAT)
   application: Ultima VII
   file-extension: dat
   endian: le
