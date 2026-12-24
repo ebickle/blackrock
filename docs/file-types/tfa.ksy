@@ -1,6 +1,6 @@
 meta:
-  id: tfa
-  title: Ultima VII Type Flags and Attributes (TFA.DAT)
+  id: tfa_dat
+  title: Ultima VII Type Flags and Attributes (tfa.dat)
   application: Ultima VII
   file-extension: dat
   endian: le
@@ -28,9 +28,9 @@ types:
         doc: Blocks movement and can be stood on
       - id: water
         type: b1
-      - id: height
+      - id: size_z
         type: b3
-      - id: class
+      - id: item_class
         type: b4
         enum: item_class
       - id: hazard
@@ -46,10 +46,10 @@ types:
         doc: Mouse clicks pass through
       - id: size_x
         type: b3
-        doc: Number of additional tiles on the x-axis that the item takes up
+        doc: Size of item on the x-axis, minus 1
       - id: size_y
         type: b3
-        doc: Number of additional tiles on the x-axis that the item takes up
+        doc: Size of item on the y-axis, minus 1
       - id: light
         type: b1
         doc: Emits light
@@ -59,17 +59,16 @@ types:
 enums:
   item_class:
     0: none
-    1: unknown1
-    2: unknown2
-    3: unknown_quantity_stackable
-    4: unknown4
-    5: unknown5
+    1: unknown_records
+    2: unknown_quality
+    4: unknown_hp
+    5: unknown_quality_flags
     6: container
-    7: unknown_egg_activate_on_approach
+    7: trigger
     8: spellbook
-    9: unknown_barge_vehicle
-    10: unknown10
+    9: vehicle
+    10: reserved
     11: virtue_stone
-    12: unknown_monster
-    13: unknown_human
+    12: creature
+    13: human
     14: unknown_building
