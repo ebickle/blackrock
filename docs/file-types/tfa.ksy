@@ -7,13 +7,13 @@ meta:
   bit-endian: be
 
 seq:
-  - id: item_types
-    type: item_type
+  - id: types
+    type: type
     repeat: expr
     repeat-expr: 1024
 
 types:
-  item_type:
+  type:
     seq:
       - id: has_sound
         type: b1

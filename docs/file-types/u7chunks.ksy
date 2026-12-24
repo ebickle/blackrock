@@ -8,8 +8,7 @@ meta:
 seq:
   - id: chunks
     type: chunk
-    repeat: expr
-    repeat-expr: _io.size / sizeof<chunk>
+    repeat: eos
 
 types:
   chunk:
@@ -17,7 +16,7 @@ types:
       - id: chunk_cells
         type: chunk_cell
         repeat: expr
-        repeat-expr: 16*16
+        repeat-expr: 256
   chunk_cell:
     seq:
       - id: flipped

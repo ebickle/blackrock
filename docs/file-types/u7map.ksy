@@ -9,7 +9,7 @@ seq:
   - id: regions
     type: region
     repeat: expr
-    repeat-expr: 12*12
+    repeat-expr: 144
 
 types:
   region:
@@ -17,4 +17,4 @@ types:
       - id: chunk_ids
         type: u2
         repeat: expr
-        repeat-expr: 16*16
+        repeat-expr: 256
